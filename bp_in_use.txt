@@ -1,0 +1,3 @@
+static.prop.streetbarrier
+static.prop.mailbox
+static.prop.atm
